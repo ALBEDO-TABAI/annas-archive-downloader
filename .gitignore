@@ -1,0 +1,20 @@
+# Downloads
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright-state/
+
+# IDE
+.idea/
+.vscode/
